@@ -7,7 +7,7 @@
   "engines": {
     "node": ">=26 <27"
   },
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.26.0",
   "scripts": {
     "bench": "tsc && node dist/index.js"
   },
