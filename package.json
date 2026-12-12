@@ -14,7 +14,7 @@
   "author": "François Martin",
   "license": "ISC",
   "devDependencies": {
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "tinybench": "6.2.5",
     "typescript": "7.0.2"
   }
