@@ -12,8 +12,8 @@ importers:
         specifier: 26.6.12
         version: 26.6.12
       tinybench:
-        specifier: 6.2.5
-        version: 6.2.5
+        specifier: 6.2.6
+        version: 6.2.6
       typescript:
         specifier: 7.1.2
         version: 7.1.2
@@ -149,8 +149,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  tinybench@6.2.5:
-    resolution: {integrity: sha512-b/8GRMdnY4cqkfCLyaFpTGIv1qwfi3oT0mWaepwT++6Z/ZrYehNfZZ2JDKVLKGhNoEkS3IIB1ELtCT0XS5DtOA==}
+  tinybench@6.2.6:
+    resolution: {integrity: sha512-0VTuwLCnhglnPcrN1N4QAE2OIjYP25YJy6/o5YEYG6I9vrJ+z60WX4tLgozOyxo4M5P0XwLO/SnwPfH+mlR/Yg==}
     engines: {node: '>=20.0.0'}
 
   typescript@7.1.2:
@@ -230,7 +230,7 @@ snapshots:
   '@typescript/typescript-win32-x64@7.1.2':
     optional: true
 
-  tinybench@6.2.5: {}
+  tinybench@6.2.6: {}
 
   typescript@7.1.2:
     optionalDependencies:
